@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.fuliuget.badgenerations.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "badgenerations.refmap.json",
+  "mixins": [
+    "FlatLevelSourceMixin",
+    "ChunkGeneratorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
